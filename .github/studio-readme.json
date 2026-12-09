@@ -1,0 +1,18 @@
+{
+  "title": "openresty-starter",
+  "description": "使用 openresty 开发的项目模板。",
+  "navigation": {
+    "项目介绍": "#overview",
+    "文档": "#documentation",
+    "许可": "#license",
+    "支持": "#support",
+    "问题反馈": "https://github.com/phenix3443/openresty-starter/issues"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "https://github.com/phenix3443/openresty-starter/blob/master/LICENSE",
+      "image": "https://img.shields.io/badge/license-MIT-blue"
+    }
+  ]
+}
